@@ -1,0 +1,26 @@
+:root{--ink:#0b0b0b;--sub:#52514e;--line:#e4e3df;--bg:#f7f6f3;--card:#fcfcfb;--blue:#2a78d6;--red:#c92f2f;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header,main,footer{max-width:1040px;margin:0 auto;padding:16px}
+h1{font-size:1.6rem;margin:.3em 0}h2{font-size:1.15rem;margin:0 0 .3em}header p,footer,.note{color:var(--sub);font-size:.9rem}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+button,select{font:inherit;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;cursor:pointer;color:var(--ink)}
+button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px;min-width:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:16px}.kpis .card{margin:0}
+.kpis b{font-size:1.9rem;display:block}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+svg{width:100%;height:auto;display:block;font-size:12px;fill:var(--sub)}
+.scroll{overflow-x:auto}.scroll svg.wide{min-width:640px}
+table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+.grid td,.grid th{text-align:center;padding:4px;border:2px solid var(--card)}
+.gA{background:#104281;color:#fff}.gB{background:#2a78d6;color:#fff}.gC{background:#9ec5f4}.gD{background:#e3eefc}
+.grid td.bad{border:3px solid var(--red);font-weight:700}
+.b1{border-color:#d08a00;background:#fff5df}.b2{border-color:var(--red);background:#fdeaea}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem;color:var(--sub)}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}
+details{border-top:1px solid var(--line);padding:8px 0}summary{cursor:pointer;font-weight:600}details details{border:0;font-size:.9rem}details details summary{font-weight:400;color:var(--sub)}
+#tip{position:fixed;display:none;background:#111;color:#fff;border-radius:6px;padding:5px 9px;font-size:.82rem;pointer-events:none;white-space:pre;z-index:9}
+
+.disclaimer{display:inline-block;margin-left:8px;font-weight:600}
+
+.explain{display:block;margin-top:6px;line-height:1.8}
